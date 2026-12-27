@@ -2,17 +2,13 @@ services:
   - type: web
     name: cafe-chic
     runtime: node
-    plan: 0.5c-512mb
+    plan: free
     region: frankfurt
     buildCommand: npm install --omit=dev
     startCommand: npm start
     healthCheckPath: /
     envVars:
       - key: DATA_DIR
-        value: /var/data
+        value: /tmp/cafe-chic-data
       - key: ADMIN_SETUP_KEY
         generateValue: true
-    disk:
-      name: cafe-chic-data
-      mountPath: /var/data
-      sizeGB: 1
