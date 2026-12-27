@@ -1,0 +1,57 @@
+{
+  "users": [
+    {
+      "id": "e9ce7489-b0b9-41e3-8202-b978fd0fde13",
+      "name": "Admin Café Chic",
+      "email": "admin@cafechic.bj",
+      "salt": "7132ec028cc2b1f83b4e275b4cee713a",
+      "hash": "2ab7dd84f36845b205ce01b3b147fcdf5e44b16fd02b260bad4fe43c193897610cbbd5159ab08cf27cd5b607afe0a807b5cf65578c12a1556f71de2a8cf10b97"
+    }
+  ],
+  "orders": [],
+  "requests": [
+    {
+      "id": "REQ-104",
+      "name": "Aïcha S.",
+      "phone": "+229 97 42 18 06",
+      "subject": "Réservation pour 8 personnes",
+      "message": "Bonjour, est-il possible de réserver une table samedi à 19h30 pour un anniversaire ?",
+      "time": "Aujourd’hui, 10:24",
+      "status": "pending",
+      "reply": ""
+    },
+    {
+      "id": "REQ-103",
+      "name": "Martin K.",
+      "phone": "+229 96 10 35 44",
+      "subject": "Question sur la livraison",
+      "message": "Livrez-vous jusqu’à Tankpè ? Je voudrais commander pour ce soir.",
+      "time": "Aujourd’hui, 09:12",
+      "status": "pending",
+      "reply": ""
+    }
+  ],
+  "works": [
+    {
+      "id": "work-kitchen",
+      "title": "Préparation des commandes",
+      "description": "Suivre les plats en cuisine et les priorités.",
+      "progress": 75,
+      "owner": "Équipe cuisine"
+    },
+    {
+      "id": "work-delivery",
+      "title": "Livraisons du jour",
+      "description": "Coordonner les départs et confirmer les clients.",
+      "progress": 48,
+      "owner": "Coursiers"
+    },
+    {
+      "id": "work-stock",
+      "title": "Approvisionnement",
+      "description": "Vérifier les stocks et préparer les achats.",
+      "progress": 30,
+      "owner": "Responsable achats"
+    }
+  ]
+}

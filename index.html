@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Café Chic — café restaurant à Calavi. Commandez vos plats, boissons et menus en ligne." />
+    <meta name="theme-color" content="#163a24" />
+    <title>Café Chic · Calavi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="announcement"><span>✦</span> Livraison à Calavi · Commandez avant 21h00 <span>✦</span></div>
+    <header class="site-header" id="accueil">
+      <a class="brand" href="#accueil" aria-label="Café Chic accueil">
+        <img src="public/assets/logo-cafe-chic.webp" alt="Logo Café Chic" />
+        <span>Café Chic<small>CAFÉ · RESTAURANT</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="#menu">La carte</a><a href="#histoire">Notre adresse</a><a href="#contact">Contact</a>
+      </nav>
+      <button class="cart-button" id="cartButton" aria-label="Ouvrir le panier"><span class="bag-icon">⌑</span> Panier <b id="cartCount">0</b></button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">BIENVENUE CHEZ NOUS</p>
+          <h1>Mangez chic,<br /><em>dans un cadre chic.</em></h1>
+          <p class="hero-text">Une pause gourmande, généreuse et faite avec le cœur. Profitez de nos recettes maison à table, à emporter ou directement chez vous à Calavi.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#menu">Voir la carte <span>↗</span></a><a class="text-link" href="#histoire">Découvrir Café Chic <span>→</span></a></div>
+          <div class="hero-meta"><span><strong>★ 4,8/5</strong> sur votre satisfaction</span><span class="dot"></span><span>Ouvert aujourd’hui<br /><strong>07h30 — 22h00</strong></span></div>
+        </div>
+        <div class="hero-image-wrap"><div class="hero-image"><img src="public/assets/facade-cafe-chic.webp" alt="Façade du restaurant Café Chic" /></div><div class="floating-note"><span>☕</span><div><strong>Le goût du fait maison</strong><small>Depuis Calavi, avec amour</small></div></div></div>
+      </section>
+
+      <section class="trust-strip"><div><span class="trust-icon">✦</span><strong>Produits frais</strong><small>Choisis chaque matin</small></div><div><span class="trust-icon">⌁</span><strong>Livraison rapide</strong><small>Dans toute la zone de Calavi</small></div><div><span class="trust-icon">✓</span><strong>Paiement sécurisé</strong><small>Mobile Money ou espèces</small></div><div><span class="trust-icon">♡</span><strong>Fait avec amour</strong><small>Une cuisine qui vous ressemble</small></div></section>
+
+      <section class="menu-section" id="menu">
+        <div class="section-heading"><div><p class="eyebrow">POUR LES PETITES ET GRANDES FAIMS</p><h2>Notre carte</h2></div><p>Des classiques qui réconfortent,<br />des saveurs qui surprennent.</p></div>
+        <div class="menu-toolbar"><div class="filters" role="tablist" aria-label="Catégories du menu"><button class="filter active" data-category="all">Tout voir</button><button class="filter" data-category="plats">Plats</button><button class="filter" data-category="petites-faims">Petites faims</button><button class="filter" data-category="boissons">Boissons</button><button class="filter" data-category="cafe">Café & thé</button></div><label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Rechercher un plat..." /></label></div>
+        <div class="menu-grid" id="menuGrid"></div>
+        <div class="empty-state" id="emptyState" hidden>Aucun plat ne correspond à votre recherche.</div>
+        
+        <div class="menu-foot"><img src="public/assets/menu-vip.webp" alt="Extrait du menu VIP de Café Chic" /><div><p class="eyebrow">ENVIE DE VOIR PLUS ?</p><h3>Notre carte complète est ici.</h3><p>Retrouvez toutes nos spécialités et laissez-vous guider par vos envies.</p></div><a class="button button-outline" href="public/assets/menu-vip.webp" target="_blank">Voir le menu VIP ↗</a></div>
+      </section>
+
+      <section class="story" id="histoire"><div class="story-image"><img src="public/assets/badge-cafe-chic.webp" alt="Badge Café Chic" /></div><div class="story-copy"><p class="eyebrow">NOTRE PETIT COIN DE PARADIS</p><h2>Un café, une table,<br /><em>un moment à vous.</em></h2><p>Café Chic vous accueille à Hêvié Dossounou, 2e von à gauche après l’église originale en allant vers Tori. Venez partager un bon plat, prendre un café ou simplement ralentir un peu.</p><div class="address"><span>⌖</span><div><strong>Hêvié Dossounou, Calavi</strong><small>2e von à gauche après l’église originale</small></div></div><a class="text-link" href="https://www.google.com/maps/search/Caf%C3%A9+Chic+Calavi" target="_blank" rel="noreferrer">Voir l’itinéraire <span>↗</span></a></div></section>
+
+      <section class="cta" id="contact"><div><p class="eyebrow">ON SE RETROUVE QUAND ?</p><h2>Votre table vous attend.</h2><p>Pour une réservation ou une question, notre équipe vous répond avec plaisir.</p></div><div class="cta-actions"><a class="button button-light" href="tel:+22901943709080">Appeler le restaurant</a><a class="button button-ghost" href="https://wa.me/22901943709080" target="_blank" rel="noreferrer">WhatsApp ↗</a></div></section>
+    </main>
+
+    <footer class="footer"><div class="footer-brand"><img src="public/assets/logo-cafe-chic.webp" alt="Café Chic" /><p>Manger chic, dans un cadre chic.</p></div><div><strong>Horaires</strong><p>Lun — Dim<br />07h30 — 22h00</p></div><div><strong>Nous trouver</strong><p>Hêvié Dossounou, Calavi<br />+229 01 94 37 09 80</p></div><div class="footer-bottom">© 2026 Café Chic · Tous droits réservés</div></footer>
+
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Panier" aria-hidden="true"><div class="drawer-header"><div><p class="eyebrow">VOTRE SÉLECTION</p><h2>Mon panier</h2></div><button class="close-button" id="closeCart" aria-label="Fermer le panier">×</button></div><div class="cart-items" id="cartItems"></div><div class="cart-summary"><div><span>Sous-total</span><strong id="cartSubtotal">0 FCFA</strong></div><small>Les frais de livraison sont calculés à l’étape suivante.</small><button class="button button-primary full" id="checkoutButton">Passer la commande <span>→</span></button></div></aside><div class="overlay" id="overlay"></div>
+
+    <div class="modal-shell" id="checkoutModal" aria-hidden="true"><div class="modal"><button class="close-button" id="closeModal" aria-label="Fermer">×</button><div class="modal-header"><p class="eyebrow">DERNIÈRE ÉTAPE</p><h2>Finaliser ma commande</h2><p>Vous êtes à quelques secondes de votre repas.</p></div><form id="checkoutForm"><div class="order-type"><label class="choice active"><input type="radio" name="orderType" value="delivery" checked /><span>⌁</span><strong>Livraison<small>À Calavi</small></strong></label><label class="choice"><input type="radio" name="orderType" value="pickup" /><span>⌖</span><strong>Retrait sur place<small>Prêt en 20 min</small></strong></label></div><div class="form-grid"><label>Nom complet<input required name="name" placeholder="Votre nom" autocomplete="name" /></label><label>Téléphone<input required name="phone" type="tel" placeholder="01 00 00 00 00" autocomplete="tel" /></label></div><label id="addressField">Adresse de livraison<input name="address" placeholder="Quartier, repère, von..." autocomplete="street-address" /></label><fieldset><legend>Moyen de paiement</legend><label class="payment"><input type="radio" name="payment" value="momo" checked /><span class="payment-logo yellow">M</span><strong>MTN Mobile Money</strong><small>Instantané</small></label><label class="payment"><input type="radio" name="payment" value="moov" /><span class="payment-logo blue">M</span><strong>Moov Money</strong><small>Instantané</small></label><label class="payment"><input type="radio" name="payment" value="cash" /><span class="payment-logo cash">₣</span><strong>Espèces</strong><small>À la livraison / au retrait</small></label></fieldset><label>Note pour la cuisine <textarea name="note" rows="2" placeholder="Sans oignon, sauce à part... (optionnel)"></textarea></label><button class="button button-primary full" type="submit">Confirmer la commande <span>→</span></button><p class="secure-note">⌁ Vos informations sont utilisées uniquement pour traiter votre commande.</p></form></div></div><div class="toast" id="toast" role="status"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

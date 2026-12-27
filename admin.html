@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Administration · Café Chic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="admin.css" />
+  <style>
+    .auth-screen{position:fixed;inset:0;z-index:100;background:#f5f2ea;display:grid;place-items:center;padding:20px}.auth-card{width:min(430px,100%);background:#fffdf8;border:1px solid #e4e2d9;border-radius:6px;padding:38px;box-shadow:0 20px 55px rgba(29,45,31,.11)}.auth-brand{display:flex;align-items:center;gap:11px;color:#173c25;text-decoration:none;font:700 25px 'Playfair Display';line-height:.9;margin-bottom:30px}.auth-brand img{width:52px;height:52px;border-radius:50%;object-fit:cover}.auth-brand small{display:block;font:600 8px 'DM Sans';letter-spacing:.18em;margin-top:7px;color:#b66a35}.auth-card h1{font:700 30px 'Playfair Display';color:#173c25;margin:0 0 8px}.auth-card p{color:#737b73;font-size:12px;line-height:1.6;margin:0 0 22px}.auth-card label{display:block;color:#737b73;font-size:11px;margin:14px 0}.auth-card input{display:block;width:100%;border:1px solid #e4e2d9;background:#fff;padding:12px;margin-top:6px;font:12px 'DM Sans';outline-color:#b66a35}.auth-submit{width:100%;border:0;border-radius:4px;background:#173c25;color:#fff;padding:13px;font:700 12px 'DM Sans';cursor:pointer;margin-top:12px}.auth-submit:hover{background:#285a36}.auth-switch{color:#b66a35!important;text-align:center;cursor:pointer;margin:18px 0 0!important;font-weight:700}.auth-error{color:#b94b3b!important;background:#f8e8e5;padding:9px;border-radius:3px;margin:10px 0!important}
+  </style>
+</head>
+<body>
+  <section class="auth-screen" id="authScreen">
+    <div class="auth-card">
+      <a class="auth-brand" href="index.html"><img src="public/assets/logo-cafe-chic.webp" alt="Café Chic" /><span>Café Chic<small>ADMINISTRATION</small></span></a>
+      <div id="authContent"></div>
+    </div>
+  </section>
+  <aside class="sidebar">
+    <a class="admin-brand" href="index.html"><img src="public/assets/logo-cafe-chic.webp" alt="Café Chic" /><span>Café Chic<small>ESPACE ADMIN</small></span></a>
+    <nav aria-label="Navigation administrateur">
+      <button class="nav-item active" data-view="overview"><span>▦</span> Vue d’ensemble</button>
+      <button class="nav-item" data-view="orders"><span>↺</span> Commandes <b id="orderBadge">0</b></button>
+      <button class="nav-item" data-view="requests"><span>✉</span> Demandes clients <b id="requestBadge">0</b></button>
+      <button class="nav-item" data-view="work"><span>✓</span> Suivi des travaux</button>
+    </nav>
+    <div class="sidebar-bottom"><a href="index.html">← Retour au site</a><span>Administrateur connecté</span></div>
+  </aside>
+  <main class="admin-main">
+    <header class="topbar"><div><p class="eyebrow">TABLEAU DE PILOTAGE</p><h1 id="pageTitle">Vue d’ensemble</h1></div><div class="admin-user"><span class="avatar">A</span><div><strong>Admin Café Chic</strong><small>Hêvié · Calavi</small></div></div></header>
+    <div id="appView"></div>
+  </main>
+  <div class="toast" id="toast"></div>
+  <script src="admin.js"></script>
+</body>
+</html>

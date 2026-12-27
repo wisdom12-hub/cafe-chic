@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Menu VIP Café Chic — découvrez nos plats, boissons et spécialités à Calavi." />
+  <title>Menu VIP · Café Chic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="vip.css" />
+</head>
+<body>
+  <div class="vip-top"><span>CAFÉ CHIC</span><span>MENU VIP · CALAVI</span><a href="index.html#menu">← Retour à la carte</a></div>
+  <main class="vip-page">
+    <section class="vip-hero">
+      <div class="vip-hero-copy"><p class="eyebrow">POUR LES ENVIES QUI COMPTENT</p><h1>Le menu<br /><em>qui vous ressemble.</em></h1><p>Des recettes généreuses, des boissons fraîches et ce petit supplément d’âme qui rend chaque passage chez Café Chic mémorable.</p><a class="vip-button" href="index.html#menu">Commander maintenant <span>↗</span></a></div>
+      <div class="vip-cover"><div class="cover-frame"><img src="public/assets/menu-vip.webp" alt="Menu VIP Café Chic original" /></div><span class="cover-stamp">MENU<br /><b>VIP</b></span><span class="cover-note">Fait maison<br /><b>avec amour</b></span></div>
+    </section>
+    <section class="vip-intro"><div><p class="eyebrow">NOTRE SÉLECTION</p><h2>Choisissez votre<br /><em>moment gourmand.</em></h2></div><p>Installez-vous, prenez votre temps. Chaque plat est préparé à la commande pour vous servir le meilleur de Café Chic.</p></section>
+    <div class="vip-tabs" role="tablist" aria-label="Catégories du menu VIP"><button class="active" data-vip-filter="all">Tout le menu</button><button data-vip-filter="plats">Plats</button><button data-vip-filter="faims">Petites faims</button><button data-vip-filter="boissons">Café & boissons</button></div>
+    <section class="vip-grid" id="vipGrid">
+      <article class="vip-card featured" data-vip-category="plats"><div class="vip-card-media"><img src="public/assets/food/pasta.jpg" alt="Spaghetti poulet" /><span>SIGNATURE</span></div><div class="vip-card-body"><p class="card-kicker">SPAGHETTI</p><h3>Spaghetti · Poulet</h3><p>Spaghetti, sauce maison et poulet grillé.</p><strong>2 000 FCFA</strong><a href="index.html#menu">Ajouter au panier +</a></div></article>
+      <article class="vip-card" data-vip-category="plats"><div class="vip-card-media"><img src="public/assets/food/pasta.jpg" alt="Spaghetti bolognaise" /></div><div class="vip-card-body"><p class="card-kicker">SPAGHETTI</p><h3>Spaghetti bolognaise</h3><p>Une sauce bolognaise généreuse et des légumes frais.</p><strong>3 000 FCFA</strong><a href="index.html#menu">Ajouter au panier +</a></div></article>
+      <article class="vip-card" data-vip-category="plats"><div class="vip-card-media"><img src="public/assets/food/brochette.jpg" alt="Brochette de bœuf" /></div><div class="vip-card-body"><p class="card-kicker">GRILLÉ MINUTE</p><h3>Brochette de bœuf</h3><p>Bœuf mariné, grillé minute et servi bien chaud.</p><strong>2 500 FCFA</strong><a href="index.html#menu">Ajouter au panier +</a></div></article>
+      <article class="vip-card" data-vip-category="faims"><div class="vip-card-media"><img src="public/assets/food/omelette.jpg" alt="Omelette jambon fromage" /></div><div class="vip-card-body"><p class="card-kicker">OMELETTE</p><h3>Jambon · fromage</h3><p>Fondante, dorée et généreuse comme on l’aime.</p><strong>1 500 FCFA</strong><a href="index.html#menu">Ajouter au panier +</a></div></article>
+      <article class="vip-card" data-vip-category="faims"><div class="vip-card-media"><img src="public/assets/food/salade.jpg" alt="Salade fraîcheur" /></div><div class="vip-card-body"><p class="card-kicker">FRAÎCHEUR</p><h3>Salade fraîcheur</h3><p>Laitue, carotte, concombre, betterave et œuf.</p><strong>2 500 FCFA</strong><a href="index.html#menu">Ajouter au panier +</a></div></article>
+      <article class="vip-card" data-vip-category="boissons"><div class="vip-card-media"><img src="public/assets/food/cafe.jpg" alt="Café au lait" /></div><div class="vip-card-body"><p class="card-kicker">CAFÉ & THÉ</p><h3>Café au lait</h3><p>Doux, onctueux, préparé à la minute.</p><strong>1 500 FCFA</strong><a href="index.html#menu">Ajouter au panier +</a></div></article>
+      <article class="vip-card" data-vip-category="boissons"><div class="vip-card-media"><img src="public/assets/food/boissons.jpg" alt="Jus frais" /></div><div class="vip-card-body"><p class="card-kicker">BOISSON FRAÎCHE</p><h3>Jus ananas · citron · bissap</h3><p>Un trio frais et coloré, préparé maison.</p><strong>1 500 FCFA</strong><a href="index.html#menu">Ajouter au panier +</a></div></article>
+      <article class="vip-card quote-card" data-vip-category="all"><span>“</span><p>La simplicité a meilleur goût quand elle est préparée avec amour.</p><small>— L’équipe Café Chic</small></article>
+    </section>
+    <section class="vip-bottom"><div><p class="eyebrow">VOUS AVEZ FAIM ?</p><h2>On prépare votre table.</h2></div><a class="vip-button light" href="index.html#menu">Voir toute la carte <span>→</span></a></section>
+  </main>
+  <footer class="vip-footer"><span>Café Chic · Hêvié Dossounou, Calavi</span><span>07h30 — 22h00 · +229 01 94 37 09 80</span></footer>
+  <script>
+    const tabs=document.querySelectorAll('[data-vip-filter]');
+    const cards=document.querySelectorAll('[data-vip-category]');
+    tabs.forEach(tab=>tab.addEventListener('click',()=>{tabs.forEach(item=>item.classList.remove('active'));tab.classList.add('active');const filter=tab.dataset.vipFilter;cards.forEach(card=>{card.hidden=filter!=='all'&&card.dataset.vipCategory!==filter&&card.dataset.vipCategory!=='all';});}));
+  </script>
+</body>
+</html>
